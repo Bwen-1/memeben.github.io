@@ -22,16 +22,64 @@
                         <nick>MemeBen</nick>
                     </zones>
                     <infoL>Main role: GFX/Designer</infoL>
-                    <infoL>Total Tournament Participations: 15</infoL>
+                    <infoL>Total Tournament Participations: 17</infoL>
                 </info-p>
                 <last>
                     <lst-t>Last Tornament</lst-t>
-                    <a href="https://osu.ppy.sh/community/forums/topics/2176063"><img class="ic" src="https://i.ppy.sh/528e3861bc07b6c49e0da38edd413a3224387337/68747470733a2f2f617269616f73752e6e656f6369746965732e6f72672f67676c62616e6e65722e706e67" height="100px"></img></a>
+                    <a href="https://osu.ppy.sh/community/forums/topics/2254527"><img class="ic" src="portfolio/exmpls/main-banner.png" height="100px"></img></a>
                 </last>
             </insidePlayer>
-            <updt>Updated: 17 August 2026</updt>
+            <updt>Updated: 24 October 2026</updt>
         </player>
         <tourns>
+            <tour-box>
+                <info-m>
+                    <img class="ic" src="https://cdn.discordapp.com/icons/1558445554558570528/f9259a1f397c1ae27667c3a91b3f5237.webp" width="100px"></img>
+                    <tit-b>
+                        <tour>
+                            <a href="https://osu.ppy.sh/community/forums/topics/2254527">osu! PSTU CUP 2026</a><time>19 October - ### 2026</time>
+                        </tour>
+                        <tags>
+                            <role>Role: Designer</role>
+                            <roletags>
+                                <tag>Main GFX</tag>
+                            </roletags>
+                        </tags>
+                    </tit-b>
+                    <div class="colps" onclick="collaps('PST26')">More Info</div>
+                </info-m>
+                <div class="contnPST26">
+                    <exmp>
+                        Main Banner:
+                        <img class="exmpl" src="portfolio/exmpls/main-banner.png" height="150px">
+                    </exmp>
+                </div>
+                </info-m>
+            </tour-box>
+            <tour-box>
+                <info-m>
+                    <img class="ic" src="https://cdn.discordapp.com/icons/1488706918867406948/2be16ed34542cf52399a64bbd4dc3cfd.webp" width="100px"></img>
+                    <tit-b>
+                        <tour>
+                            <a href="https://osu.ppy.sh/community/forums/topics/2235617">Full Force Scramble</a><time>28 August - 6 December 2026</time>
+                        </tour>
+                        <tags>
+                            <role>Role: Graphics</role>
+                            <roletags>
+                                <tag>Skin GFX</tag>
+                            </roletags>
+                        </tags>
+                    </tit-b>
+                    <div class="colps" onclick="collaps('FFS')">More Info</div>
+                </info-m>
+                <div class="contnFFS">
+                    <exmp>
+                        Skin Showcase:
+                        <img class="exmpl" src="portfolio/exmpls/skingfx.png" height="150px">
+                    </exmp>
+                </div>
+                </info-m>
+            </tour-box>
             <tour-box>
                 <info-m>
                     <img class="ic" src="https://cdn.discordapp.com/icons/1461287490811068418/58b5c9c4e8071ea4b2a3020217592a2e.webp" width="100px"></img>
@@ -445,6 +493,10 @@
                         var content=document.getElementsByClassName("contnGBC26IRL");
                     } else if(id==="GGL26") {
                         var content=document.getElementsByClassName("contnGGL26");
+                    } else if(id==="FFS") {
+                        var content=document.getElementsByClassName("contnFFS");
+                    } else if(id==="PST26") {
+                        var content=document.getElementsByClassName("contnPST26");
                     }
 
                     Array.prototype.forEach.call(content, function(element) {
