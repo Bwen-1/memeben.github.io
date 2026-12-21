@@ -1,32 +1,111 @@
+<!doctype html>
 <html lang="en">
-    <head>
-        <link rel="stylesheet" href="main.css">
-        <link rel="stylesheet" href="animation.css">
-    </head>
-    <body>
-        <header>
-            <img class="logo" src="logo.png" height="90px"></img>
-            <korone>
-                <img class="name" src="inu.png" width="200px"></img>
-                <img class="korone" src="korone.png" height="150px"></img>
-            </korone>
-        </header>
-        <banner>
-            <st><img class="koron_ban" src="banner.png" width="1200px"></img></st>
-        </banner>
-        <favtext>
-            <st2><h1><txt>my favorites</txt></h1></st2>
-        </favtext>
-        <favorites>
-            <st2><img class="card" src="shizuko.png" width="300px"><name>Kawawa Shizuko</name><tagpl><tag>favorite character</tag></tagpl></img></st2>
-            <st2><img class="card" src="kotone.png" width="300px"><name>Fujita Kotone</name><tagpl><tag>favorite character</tag></tagpl></img></st2>
-            <st2><img class="card" src="korone-ban.png" width="300px"><name>inugami korone</name><tagpl><tag>favorite vtuber</tag></tagpl></img></st2>
-            <st2><img class="card" src="nana.png" width="300px"><name>nanahira</name><tagpl><tag>favorite artist</tag></tagpl></img></st2>
-        </favorites>
-        <footer>
-            <warning>
-                All rights is owned by artist/people that make that, i'm isn't getting any rights.<br>@memeben
-            </warning>
-        </footer>
-    </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>mYera (MemeBen)</title>
+  <link rel="icon" type="image/svg+xml" href="media/iconss.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body id="top">
+  <div id="loader" role="status">
+    <div class="loader-mark">
+      <img src="media/loading/logo-white.svg" fetchpriority="high">
+      <img class="loader-line" src="media/loading/loading-bar.png" fetchpriority="high">
+    </div>
+  </div>
+  <nav aria-label="Main navigation">
+    <a class="home" href="#top" aria-label="mYera — Back to top"><img src="media/about.svg"></a>
+    <a href="#about">About Me</a>
+    <a href="#works">Works</a>
+  </nav>
+  <header>
+    <img class="halftone" src="media/bitmap.png">
+    <img class="splatter" src="media/durt.png">
+    <img class="drawing" src="media/drawing.png">
+    <h1><img src="media/sticket-myera.png"></h1>
+  </header>
+  <main>
+    <div class="content">
+    <section id="about" class="about" aria-labelledby="about-title">
+      <h2 id="about-title">About Me</h2>
+      <div class="profile">
+        <img class="avatar" src="media/icon.jpg" alt="mYera’s avatar">
+        <div class="identity">
+          <img src="media/about.svg" alt="mYera">
+          <span>formerly<br>MemeBen</span>
+        </div>
+        <dl>
+          <div><dt>Role:</dt><dd>GFX</dd></div>
+          <div><dt>Total works:</dt><dd id="total"></dd></div>
+        </dl>
+        <button id="latest" aria-haspopup="dialog">
+          <span>Last work</span>
+          <img alt="">
+        </button>
+      </div>
+    </section>
+    <div id="works" class="heading">
+      <h2>Portfolio</h2>
+    </div>
+    <div class="portfolio">
+      <aside>
+      <button id="filters" aria-haspopup="dialog" aria-controls="filter-sheet" aria-expanded="false">
+        <span>Filters</span>
+        <svg width="32" height="24" viewBox="0 0 32 24" aria-hidden="true">
+          <path d="M1 3h30M6 12h20M12 21h8" stroke="currentColor" stroke-width="3"/>
+        </svg>
+      </button>
+      <div id="sort" class="panel">
+        <h3>Sort</h3>
+        <button id="sort-toggle" aria-expanded="false" aria-controls="sort-options">Sort by</button>
+        <div id="sort-options" role="group" aria-label="Sort works">
+          <button data-sort="date-desc" aria-pressed="false">Date (Des.)</button>
+          <button data-sort="date-asc" aria-pressed="false">Date (Asc.)</button>
+          <button data-sort="name-desc" aria-pressed="false">Name (Des.)</button>
+          <button data-sort="name-asc" aria-pressed="false">Name (Asc.)</button>
+        </div>
+      </div>
+      <div class="panel categories">
+        <h3>Filters</h3>
+        <div id="tags" role="group" aria-label="Filter by category"></div>
+      </div>
+      </aside>
+      <section id="gallery" aria-label="Selected works"></section>
+    </div>
+    </div>
+  </main>
+  <footer>
+    <img class="logo" src="media/logo.svg" alt="mYera">
+    <p>— graphic designer, that making MVs,<br>banners, typographic works and some<br>sort of printing enviroment.</p>
+    <div class="links">
+      <a href="https://vk.com/myerase">https://vk.com/myerase</a>
+      <a href="https://t.me/myeraSeka">https://t.me/myeraSeka</a>
+    </div>
+    <img class="qr" src="media/qr-code.svg" alt="Contact QR code">
+  </footer>
+  <dialog id="project" aria-labelledby="name">
+    <div class="detail">
+      <div id="preview"></div>
+      <div class="info">
+        <h2 id="name"></h2>
+        <div id="category" class="labels"></div>
+        <p id="year"></p>
+        <button id="expand" aria-expanded="false" aria-controls="description">More info</button>
+        <button id="close" aria-label="Close project" autofocus>×</button>
+      </div>
+    </div>
+    <div id="description" hidden>
+      <p></p>
+      <a target="_blank" rel="noopener">Open original ↗</a>
+    </div>
+  </dialog>
+  <dialog id="filter-sheet" aria-labelledby="filter-title">
+    <div class="sheet-heading">
+      <h2 id="filter-title">Filters:</h2>
+      <button id="dismiss" aria-label="Close filters">×</button>
+    </div>
+  </dialog>
+</body>
 </html>
