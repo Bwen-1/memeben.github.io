@@ -1,3 +1,4 @@
+// File or video cover, title, tags, project date (YYYY-MM-DD), width, height, optional video
 const works = [
   ['final (compessed size).png','New York County Cup 2026',['Tournaments','Stream','Forum','Banners'],'2026-05-15',1920,1080],
   ['sm2.png','Soundwave Mania 2',['Tournaments','Stream'],'2025-06-24',1920,1080],
