@@ -1,5 +1,3 @@
-// File or cover, title, tags, date (YYYY-MM-DD), width, height, { link, youtube or bilibili }
-// Set link to the project URL. An empty link hides "Open project".
 const works = [
   ['final (compessed size).png','New York County Cup 2026',['Tournaments','Stream','Forum','Banners'],'2026-05-15',1920,1080,{link:'https://osu.ppy.sh/community/forums/topics/2206326'}],
   ['sm2.png','Soundwave Mania 2',['Tournaments','Stream'],'2025-06-24',1920,1080,{link:'https://osu.ppy.sh/community/forums/topics/2067944'}],
