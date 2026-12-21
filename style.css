@@ -86,14 +86,15 @@ img {
 
 #loader::after {
   background: var(--pink);
-  mask: url(media/graphic_elements/drawing.png) center/134% auto no-repeat;
+  mask: url(media/elements/drawing.png) center/134% auto no-repeat;
   scale: 1.04
 }
 
 .loader-mark {
   position: relative;
   z-index: 1;
-  width: min(64vw, clamp(195px, 24vw, 46vh))
+  width: min(64vw, clamp(195px, 24vw, 46vh));
+  filter:brightness(0) invert(1);
 }
 
 .loader-line {
@@ -203,7 +204,8 @@ nav a:hover {
 
 nav .home {
   margin-right: auto;
-  width: min(30%, calc(var(--nav-height) * 2))
+  width: min(30%, calc(var(--nav-height) * 2));
+  filter: brightness(0)
 }
 
 nav a:last-child::before {
@@ -360,7 +362,8 @@ footer {
   gap: 1.6cqw;
   font-size: 1.8cqw;
   font-weight: 700;
-  line-height: 1
+  line-height: 1;
+  filter:brightness(0)
 }
 
 .identity img {
@@ -599,7 +602,7 @@ footer::before {
   inset: auto 0 calc(100% - 1px);
   pointer-events: none;
   height: 200px;
-  background: url(media/graphic_elements/footer-gradient.png) center bottom / auto 100% repeat-x;
+  background: url(media/elements/footer-gradient.png) center bottom / auto 100% repeat-x;
 }
 
 .logo {
@@ -707,7 +710,7 @@ dialog::backdrop {
 
 #description {
   padding: 0 2.5cqw 2cqw;
-  font-size: max(16px, 1.7cqw)
+  font-size: max(16px, 1.7cqw);
 }
 
 #description a {

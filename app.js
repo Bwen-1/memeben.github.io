@@ -17,7 +17,8 @@ const works = [
   ['1st.png',"Dreaxkom's 6 Digit Battle Royale",['Tournaments','Stream','Forum','Banners'],'2025-09-30',1920,640],
   ['gbc-2025-summer.jpg','GBC 2025 Summer',['Tournaments','VFX','Sheet'],'2025-02-25',16,9,{bilibili:'BV18z7SzDEAX'}],
   ['nmwc-2026.jpg','Newcomers Mania World Cup 2026',['Tournaments','VFX'],'2026-12-17',16,9,{youtube:'lyFWXUApb8M'}],
-  ['fins-all-mode.jpg',"Fin's All Mode Event",['Tournaments','VFX','Badges'],'2026-05-28',16,9,{youtube:'1B2TSpMVVKg'}]
+  ['fins-all-mode.jpg',"Fin's All Mode Event",['Tournaments','VFX','Badges'],'2026-05-28',16,9,{youtube:'1B2TSpMVVKg'}],
+  ['tdr.png',"The Reaper Cup",['Tournaments','Forum','Stream'],'2026-12-14',1920,1080]
 ]
 
 const $ = selector => document.querySelector(selector)
