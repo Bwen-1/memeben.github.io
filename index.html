@@ -97,9 +97,11 @@
         <button id="close" aria-label="Close project" autofocus>×</button>
       </div>
     </div>
-    <div id="description" hidden>
-      <p></p>
-      <a target="_blank" rel="noopener">Open original ↗</a>
+    <div id="description" inert>
+      <div class="detail-links">
+        <a target="_blank" rel="noopener">Open original ↗</a>
+        <a id="project-link" target="_blank" rel="noopener">Open project ↗</a>
+      </div>
     </div>
   </dialog>
   <dialog id="filter-sheet" aria-labelledby="filter-title">

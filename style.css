@@ -706,14 +706,35 @@ dialog::backdrop {
 }
 
 #description {
-  padding: 0 2.5cqw 2cqw;
-  font-size: max(16px, 1.7cqw)
+  display: grid;
+  grid-template-rows: 1fr;
+  font-size: max(16px, 1.7cqw);
+  transition: grid-template-rows .3s ease, opacity .25s ease, transform .3s ease
+}
+
+#description[inert] {
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transform: translateY(-8px)
+}
+
+.detail-links {
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5em;
+  padding-inline: 2.5cqw
 }
 
 #description a {
   color: var(--pink);
-  margin-top: .6em;
+  margin-block: .4em 2cqw;
   width: fit-content
+}
+
+#project-link:not([href]) {
+  display: none
 }
 
 #close {
@@ -1202,8 +1223,12 @@ dialog::backdrop {
     grid-area: 3/2
   }
 
-  #description {
-    padding: 0 4cqw 4cqw
+  .detail-links {
+    padding-inline: 4cqw
+  }
+
+  #description a {
+    margin-bottom: 4cqw
   }
 }
 

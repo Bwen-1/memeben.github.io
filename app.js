@@ -1,23 +1,24 @@
-// File or video cover, title, tags, project date (YYYY-MM-DD), width, height, optional video
+// File or cover, title, tags, date (YYYY-MM-DD), width, height, { link, youtube or bilibili }
+// Set link to the project URL. An empty link hides "Open project".
 const works = [
-  ['final (compessed size).png','New York County Cup 2026',['Tournaments','Stream','Forum','Banners'],'2026-05-15',1920,1080],
-  ['sm2.png','Soundwave Mania 2',['Tournaments','Stream'],'2025-06-24',1920,1080],
-  ['fifth-fixed.jpg','GBC 2025 Autumn',['Tournaments','Forum','Sheet','Badges','Skin'],'2025-10-19',5333,1600],
-  ['skingfx.png','Full Force Scramble',['Tournaments','Skin'],'2026-08-28',1920,1080],
-  ['banner3.png','The Third Impact',['Tournaments','Forum'],'2026-02-21',13313,4438],
-  ['bg-main.png','Gambling Gulag League 2',['Tournaments','Stream'],'2026-05-01',1920,1080],
-  ['nyss.png','New York State Showdown 2025',['Tournaments','Stream'],'2025-06-10',1920,1080],
-  ['banner-01-01.png','GBC 2026 Summer',['Tournaments','Forum','Polygraph','Skin'],'2026-06-21',1536,448],
-  ['ATFmain4.png','Advanced Taiko Frontier #1',['Tournaments','Skin','Forum'],'2026-02-04',1920,660],
-  ['NCC-str-sn.png','Nightcore Cup',['Tournaments','Stream','Forum','Banners'],'2026-02-01',1920,1080],
-  ['main-banner.png','osu! PSTU CUP 2026',['Tournaments','Stream','Forum','Banners'],'2026-10-19',1200,500],
-  ['Banner-map.png','Drum And Bass Enjoyers Cup 4',['Tournaments','Forum'],'2025-03-24',2048,470],
-  ['shalu-main-banner.png','Shalu’s Casual Tournament 2',['Tournaments','Stream','Forum','Banners'],'2025-05-03',3195,1065],
-  ['qual-nm5.png','Strongest ASCII Battlegrounds',['Tournaments','Stream','Banners'],'2025-08-16',1320,420],
-  ['1st.png',"Dreaxkom's 6 Digit Battle Royale",['Tournaments','Stream','Forum','Banners'],'2025-09-30',1920,640],
-  ['gbc-2025-summer.jpg','GBC 2025 Summer',['Tournaments','VFX','Sheet'],'2025-02-25',16,9,{bilibili:'BV18z7SzDEAX'}],
-  ['nmwc-2026.jpg','Newcomers Mania World Cup 2026',['Tournaments','VFX'],'2026-12-17',16,9,{youtube:'lyFWXUApb8M'}],
-  ['fins-all-mode.jpg',"Fin's All Mode Event",['Tournaments','VFX','Badges'],'2026-05-28',16,9,{youtube:'1B2TSpMVVKg'}]
+  ['final (compessed size).png','New York County Cup 2026',['Tournaments','Stream','Forum','Banners'],'2026-05-15',1920,1080,{link:''}],
+  ['sm2.png','Soundwave Mania 2',['Tournaments','Stream'],'2025-06-24',1920,1080,{link:''}],
+  ['fifth-fixed.jpg','GBC 2025 Autumn',['Tournaments','Forum','Sheet','Badges','Skin'],'2025-10-19',5333,1600,{link:''}],
+  ['skingfx.png','Full Force Scramble',['Tournaments','Skin'],'2026-08-28',1920,1080,{link:''}],
+  ['banner3.png','The Third Impact',['Tournaments','Forum'],'2026-02-21',13313,4438,{link:''}],
+  ['bg-main.png','Gambling Gulag League 2',['Tournaments','Stream'],'2026-05-01',1920,1080,{link:''}],
+  ['nyss.png','New York State Showdown 2025',['Tournaments','Stream'],'2025-06-10',1920,1080,{link:''}],
+  ['banner-01-01.png','GBC 2026 Summer',['Tournaments','Forum','Polygraph','Skin'],'2026-06-21',1536,448,{link:''}],
+  ['ATFmain4.png','Advanced Taiko Frontier #1',['Tournaments','Skin','Forum'],'2026-02-04',1920,660,{link:''}],
+  ['NCC-str-sn.png','Nightcore Cup',['Tournaments','Stream','Forum','Banners'],'2026-02-01',1920,1080,{link:''}],
+  ['main-banner.png','osu! PSTU CUP 2026',['Tournaments','Stream','Forum','Banners'],'2026-10-19',1200,500,{link:''}],
+  ['Banner-map.png','Drum And Bass Enjoyers Cup 4',['Tournaments','Forum'],'2025-03-24',2048,470,{link:''}],
+  ['shalu-main-banner.png','Shalu’s Casual Tournament 2',['Tournaments','Stream','Forum','Banners'],'2025-05-03',3195,1065,{link:''}],
+  ['qual-nm5.png','Strongest ASCII Battlegrounds',['Tournaments','Stream','Banners'],'2025-08-16',1320,420,{link:''}],
+  ['1st.png',"Dreaxkom's 6 Digit Battle Royale",['Tournaments','Stream','Forum','Banners'],'2025-09-30',1920,640,{link:''}],
+  ['gbc-2025-summer.jpg','GBC 2025 Summer',['Tournaments','VFX','Sheet'],'2025-02-25',16,9,{bilibili:'BV18z7SzDEAX',link:'https://osu.ppy.sh/beatmapsets/2381214#mania/5147813'}],
+  ['nmwc-2026.jpg','Newcomers Mania World Cup 2026',['Tournaments','VFX'],'2026-12-17',16,9,{youtube:'lyFWXUApb8M',link:'https://osu.ppy.sh/community/forums/topics/2246833?n=1'}],
+  ['fins-all-mode.jpg',"Fin's All Mode Event",['Tournaments','VFX','Badges'],'2026-05-28',16,9,{youtube:'1B2TSpMVVKg',link:'https://osu.ppy.sh/beatmapsets/2581619'}]
 ]
 
 const $ = selector => document.querySelector(selector)
@@ -84,7 +85,7 @@ function render() {
   })
   const heights = widths.map(() => 0)
   items.forEach((work,i) => {
-    const [file,title,tags,,width,height,video] = work
+    const [file,title,tags,,width,height,options = {}] = work
     const ratio = width / height
     const col = heights.indexOf(Math.min(...heights))
     const card = document.createElement('button')
@@ -99,7 +100,7 @@ function render() {
     const badges = document.createElement('span')
     badges.className = 'labels'
     badges.append(...labels(tags))
-    if (video) {
+    if (options.youtube || options.bilibili) {
       const cover = document.createElement('span')
       cover.className = 'video-cover'
       img.alt = `${title} — Video`
@@ -205,42 +206,43 @@ for (const tag of new Set(['All',...works.flatMap(work => work[2])])) {
 }
 
 function expand(open) {
-  $('#description').hidden = !open
+  $('#description').inert = !open
   $('#expand').textContent = open ? 'Less info' : 'More info'
   $('#expand').setAttribute('aria-expanded',open)
 }
-function showWork([file,title,tags,date,width,height,video],image) {
+function showWork([file,title,tags,date,width,height,options = {}],image) {
   $('#preview').style.aspectRatio = `${width} / ${height}`
   $('#name').textContent = title
   $('#category').replaceChildren(...labels(tags))
   $('#year').textContent = date
   const link = $('#description a')
-  const details = $('#description p')
+  const projectLink = $('#project-link')
+  if (options.link) projectLink.href = options.link
+  else projectLink.removeAttribute('href')
+  const video = options.youtube || options.bilibili
   if (video) {
-    const platform = video.youtube ? 'YouTube' : 'Bilibili'
-    const id = encodeURIComponent(video.youtube || video.bilibili)
+    const platform = options.youtube ? 'YouTube' : 'Bilibili'
+    const id = encodeURIComponent(video)
     const player = document.createElement('iframe')
     player.title = `${title} — ${platform}`
     player.referrerPolicy = 'strict-origin-when-cross-origin'
     player.dataset.cover = thumbnail(file)
     player.allow = 'fullscreen; picture-in-picture; encrypted-media'
     player.allowFullscreen = true
-    player.src = video.youtube
+    player.src = options.youtube
       ? `https://www.youtube-nocookie.com/embed/${id}?playsinline=1`
       : `https://player.bilibili.com/player.html?bvid=${id}&page=1&autoplay=0&danmaku=0`
     $('#preview').replaceChildren(player)
-    link.href = video.youtube
+    link.href = options.youtube
       ? `https://www.youtube.com/watch?v=${id}`
       : `https://www.bilibili.com/video/${id}`
     link.textContent = `Watch on ${platform} ↗`
-    details.textContent = 'Video · VFX by mYera'
   } else {
     link.href = `works/${file}`
     link.textContent = 'Open original ↗'
     const preview = link.cloneNode(false)
     preview.append(image.cloneNode())
     $('#preview').replaceChildren(preview)
-    details.textContent = `${file.split('.').pop().toUpperCase()} · Design by mYera · ${width} × ${height} px`
   }
   expand(Boolean(video))
   project.showModal()
@@ -263,7 +265,7 @@ document.addEventListener('securitypolicyviolation', event => {
   fallback.append(cover)
   player.replaceWith(fallback)
 })
-$('#expand').onclick = () => expand($('#description').hidden)
+$('#expand').onclick = () => expand($('#description').inert)
 $('#close').onclick = () => project.close()
 project.onclick = event => {
   if (event.target === project) project.close()
