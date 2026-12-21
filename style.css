@@ -144,15 +144,14 @@ dialog::backdrop{background:#10090ba8;backdrop-filter:blur(6px)}
     text-size-adjust:100%;
   }
   html:has(dialog[open]){overflow:hidden}
+  body{padding-top:var(--nav-clearance)}
   nav{
-    left:max(3%,var(--safe-left));right:max(3%,var(--safe-right));
-    width:auto;max-width:100%;margin:0;padding-inline:4%;
-    font-size:clamp(12px,4.2vw,18px);
-    transition:translate .25s,opacity .25s
+    left:var(--safe-left);right:var(--safe-right);margin-inline:auto;
+    width:min(86%,380px);max-width:calc(100% - var(--safe-left) - var(--safe-right) - 20px);
+    padding-inline:min(4vw,20px);font-size:clamp(12px,3.8vw,16px)
   }
-  nav .home{min-width:0;max-width:32%}
+  nav .home{min-width:0;max-width:30%}
   nav .home img{min-width:0;max-height:85%;object-fit:contain;object-position:left}
-  nav:not(.scrolled):not(:has(:focus-visible)){translate:0 calc(-100% - var(--nav-top));opacity:0;pointer-events:none}
   header{width:100%;margin-bottom:-50px;overflow-x:clip}
   header::before{padding-top:calc(59% + 50px)}
   h1{width:100%;left:0;top:max(-2cqw,calc(3.5% - 50px))}

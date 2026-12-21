@@ -22,13 +22,6 @@ const works = [
 
 const $ = selector => document.querySelector(selector)
 const mobile = matchMedia('(max-width:760px)')
-const nav = $('nav')
-function updateMenu() {
-  nav.classList.toggle('scrolled',window.scrollY > window.innerWidth * .32)
-}
-window.addEventListener('scroll',updateMenu,{passive:true})
-window.addEventListener('resize',updateMenu)
-updateMenu()
 let selected = 'All'
 let sortMode = 'date-desc'
 const compareName = (a,b) => a[1].localeCompare(b[1],'en',{sensitivity:'base',numeric:true})
@@ -290,7 +283,7 @@ Promise.race([ready,new Promise(resolve => setTimeout(resolve,5000))]).then(() =
   if (reduced.matches) return
   animateGallery(true)
   enter($('header'))
-  enter($('nav'),60)
+  if (!mobile.matches) enter($('nav'),60)
   enter($('h1'),90)
   enter($('main'),100)
   document.querySelectorAll('#about-title, .avatar, .identity, .profile dl > div, #latest, .heading h2, #filters, aside, aside #tags button').forEach((el,i) => enter(el,130+i*35))
