@@ -1,24 +1,26 @@
 // File or cover, title, tags, date (YYYY-MM-DD), width, height, { link, youtube or bilibili }
 // Set link to the project URL. An empty link hides "Open project".
 const works = [
-  ['final (compessed size).png','New York County Cup 2026',['Tournaments','Stream','Forum','Banners'],'2026-05-15',1920,1080,{link:''}],
-  ['sm2.png','Soundwave Mania 2',['Tournaments','Stream'],'2025-06-24',1920,1080,{link:''}],
-  ['fifth-fixed.jpg','GBC 2025 Autumn',['Tournaments','Forum','Sheet','Badges','Skin'],'2025-10-19',5333,1600,{link:''}],
-  ['skingfx.png','Full Force Scramble',['Tournaments','Skin'],'2026-08-28',1920,1080,{link:''}],
-  ['banner3.png','The Third Impact',['Tournaments','Forum'],'2026-02-21',13313,4438,{link:''}],
-  ['bg-main.png','Gambling Gulag League 2',['Tournaments','Stream'],'2026-05-01',1920,1080,{link:''}],
-  ['nyss.png','New York State Showdown 2025',['Tournaments','Stream'],'2025-06-10',1920,1080,{link:''}],
-  ['banner-01-01.png','GBC 2026 Summer',['Tournaments','Forum','Polygraph','Skin'],'2026-06-21',1536,448,{link:''}],
-  ['ATFmain4.png','Advanced Taiko Frontier #1',['Tournaments','Skin','Forum'],'2026-02-04',1920,660,{link:''}],
-  ['NCC-str-sn.png','Nightcore Cup',['Tournaments','Stream','Forum','Banners'],'2026-02-01',1920,1080,{link:''}],
-  ['main-banner.png','osu! PSTU CUP 2026',['Tournaments','Stream','Forum','Banners'],'2026-10-19',1200,500,{link:''}],
-  ['Banner-map.png','Drum And Bass Enjoyers Cup 4',['Tournaments','Forum'],'2025-03-24',2048,470,{link:''}],
-  ['shalu-main-banner.png','Shalu’s Casual Tournament 2',['Tournaments','Stream','Forum','Banners'],'2025-05-03',3195,1065,{link:''}],
-  ['qual-nm5.png','Strongest ASCII Battlegrounds',['Tournaments','Stream','Banners'],'2025-08-16',1320,420,{link:''}],
-  ['1st.png',"Dreaxkom's 6 Digit Battle Royale",['Tournaments','Stream','Forum','Banners'],'2025-09-30',1920,640,{link:''}],
-  ['gbc-2025-summer.jpg','GBC 2025 Summer',['Tournaments','VFX','Sheet'],'2025-02-25',16,9,{bilibili:'BV18z7SzDEAX',link:'https://osu.ppy.sh/beatmapsets/2381214#mania/5147813'}],
+  ['final (compessed size).png','New York County Cup 2026',['Tournaments','Stream','Forum','Banners'],'2026-05-15',1920,1080,{link:'https://osu.ppy.sh/community/forums/topics/2206326'}],
+  ['sm2.png','Soundwave Mania 2',['Tournaments','Stream'],'2025-06-24',1920,1080,{link:'https://osu.ppy.sh/community/forums/topics/2067944'}],
+  ['fifth-fixed.jpg','GBC 2025 Autumn',['Tournaments','Forum','Sheet','Badges','Skin'],'2025-10-19',5333,1600,{link:'https://osu.ppy.sh/community/forums/topics/2135606'}],
+  ['skingfx.png','Full Force Scramble',['Tournaments','Skin'],'2026-08-28',1920,1080,{link:'https://osu.ppy.sh/community/forums/topics/2235617'}],
+  ['banner3.png','The Third Impact',['Tournaments','Forum'],'2026-02-21',13313,4438,{link:'https://osu.ppy.sh/community/forums/topics/2158377'}],
+  ['bg-main.png','Gambling Gulag League 2',['Tournaments','Stream'],'2026-05-01',1920,1080,{link:'https://osu.ppy.sh/community/forums/topics/2176063'}],
+  ['nyss.png','New York State Showdown 2025',['Tournaments','Stream'],'2025-06-10',1920,1080,{link:'https://osu.ppy.sh/community/forums/topics/2090778'}],
+  ['banner-01-01.png','GBC 2026 Summer',['Tournaments','Forum','Polygraph','Skin'],'2026-06-21',1536,448,{link:'https://docs.qq.com/sheet/DTXVtb0RvY3dUR0xV'}],
+  ['ATFmain4.png','Advanced Taiko Frontier #1',['Tournaments','Skin','Forum'],'2026-02-04',1920,660,{link:'https://taiko-frontier.vercel.app/en/atf1'}],
+  ['NCC-str-sn.png','Nightcore Cup',['Tournaments','Stream','Forum','Banners'],'2026-02-01',1920,1080,{link:'https://osu.ppy.sh/community/forums/topics/2173714'}],
+  ['main-banner.png','osu! PSTU CUP 2026',['Tournaments','Stream','Forum','Banners'],'2026-10-19',1200,500,{link:'https://osu.ppy.sh/community/forums/topics/2254527'}],
+  ['Banner-map.png','Drum And Bass Enjoyers Cup 4',['Tournaments','Forum'],'2025-03-24',2048,470,{link:'https://osu.ppy.sh/community/forums/topics/2045040'}],
+  ['shalu-main-banner.png','Shalu’s Casual Tournament 2',['Tournaments','Stream','Forum','Banners'],'2025-05-03',3195,1065,{link:'https://osu.ppy.sh/community/forums/topics/2074239'}],
+  ['qual-nm5.png','Strongest ASCII Battlegrounds',['Tournaments','Stream','Banners'],'2025-08-16',1320,420,{link:'https://osu.ppy.sh/community/forums/topics/2104987'}],
+  ['1st.png',"Dreaxkom's 6 Digit Battle Royale",['Tournaments','Stream','Forum','Banners'],'2025-09-30',1920,640,{link:'https://osu.ppy.sh/community/forums/topics/2135606'}],
+  ['gbc-2025-summer.jpg','GBC 2025 Summer',['Tournaments','VFX','Sheet'],'2025-02-25',16,9,{bilibili:'BV18z7SzDEAX',link:'https://osu.ppy.sh/community/forums/topics/2045815'}],
   ['nmwc-2026.jpg','Newcomers Mania World Cup 2026',['Tournaments','VFX'],'2026-12-17',16,9,{youtube:'lyFWXUApb8M',link:'https://osu.ppy.sh/community/forums/topics/2246833?n=1'}],
-  ['fins-all-mode.jpg',"Fin's All Mode Event",['Tournaments','VFX','Badges'],'2026-05-28',16,9,{youtube:'1B2TSpMVVKg',link:'https://osu.ppy.sh/beatmapsets/2581619'}]
+  ['fins-all-mode.jpg',"Fin's All Mode Event",['Tournaments','VFX','Badges'],'2026-05-28',16,9,{youtube:'1B2TSpMVVKg',link:'https://osu.ppy.sh/community/forums/topics/2192013'}],
+  ['tdr.png',"The Reaper Cup",['Tournaments','Forum','Stream'],'2026-12-14',1920,1080,{link:'https://osu.ppy.sh/community/forums/topics/2257279'}],
+  ['main-banner-01.png',"osu! Love Live! Tournament 3",['Tournaments','Forum','Sheet'],'2026-08-18',2627,834,{link:'https://osu.ppy.sh/community/forums/topics/2268527'}]
 ]
 
 const $ = selector => document.querySelector(selector)
