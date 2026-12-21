@@ -21,7 +21,6 @@ const works = [
   ['main-banner-01.png',"osu! Love Live! Tournament 3",['Tournaments','Forum','Sheet'],'2026-08-18',2627,834,{link:'https://osu.ppy.sh/community/forums/topics/2268527'}]
 ]
 
-
 const $ = selector => document.querySelector(selector)
 const mobile = matchMedia('(max-width:760px)')
 let selected = 'All'
