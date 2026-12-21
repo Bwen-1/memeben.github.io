@@ -26,6 +26,11 @@ img{display:block;width:100%}
   100%{clip-path:inset(0)}
 }
 @media(orientation:portrait){#loader::after{mask-size:auto 100%}}
+@media(max-width:760px),(max-height:500px) and (pointer:coarse){
+  #loader{width:100%;max-width:100dvw;grid-template-columns:minmax(0,1fr)}
+  #loader::after{mask-size:contain;scale:1}
+  .loader-mark{width:min(60%,240px,55dvh)}
+}
 @keyframes fallback{to{visibility:hidden}}
 html{
   --nav-top:calc(clamp(12px,2vw,28px) + env(safe-area-inset-top));
