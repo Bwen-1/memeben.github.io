@@ -1090,7 +1090,7 @@ dialog::backdrop {
   }
 
   #tags {
-    gap: min(4.5vw, 16px);
+    gap: min(4.5vw, 10px);
     min-height: 0;
     overflow-y: auto;
     overscroll-behavior: contain;
